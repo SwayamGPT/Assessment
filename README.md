@@ -43,3 +43,7 @@ python problem3_csv_import.py --csv other.csv --db other.db
 - Each email is checked with a regex. Rows with an invalid email or an empty name are skipped and reported with their line number.
 - Duplicate emails are caught by the `UNIQUE` constraint (`IntegrityError`), skipped and reported. The check ignores case, so `RAHUL@example.com` counts as a duplicate of `rahul@example.com`.
 - Prints a summary of inserted, duplicate and invalid rows, then every stored record.
+
+## License
+
+Copyright (c) Swayam Gupta. Source-available and free to use for any purpose. You may change your own copy and send pull requests, but you may not copy the code into another project or use it to build a clone. See [LICENSE](LICENSE) for the full terms.
